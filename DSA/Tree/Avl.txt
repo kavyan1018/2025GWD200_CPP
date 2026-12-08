@@ -1,0 +1,81 @@
+/*
+
+    avl -> Adelson velsky and Landis Tree
+
+        bst -> data insert -> unbalanced -> like linked List
+
+
+    balance Factor
+
+
+                bf = HL(Height left) - HR(Height Right)
+
+
+            0        -> Perfectly balanced 
+            +1       -> Left subTree is taller
+            -1       -> Right subTree is taller
+            +2 or Greater   -> Unbalanced 
+            -2 or Smaller   -> Unbalanced 
+
+
+                        30 BF -> +1
+               BF = 0  /  \            
+                      20  40 -> BF = 0
+                     /  \  
+                    10  25 -> BF = 0
+
+
+                    BF(30)
+                        2 - 1 = 1 -> tree is balanced
+
+
+rotation
+
+    1. LL   -> Left left rotation
+    2. RR   -> Right right rotation
+    3. LR   -> Left right rotation
+    4. RL   -> Right left rotation
+
+
+    30 20 10
+
+LL -> 
+    30 
+    /
+   20
+   /
+ 10
+
+
+RR 
+
+        10  
+         \
+          20
+           \
+            30
+
+
+        20 
+        / \
+      10   30
+
+
+LR 
+
+    30 10 20
+
+     30
+    /
+    10
+      \
+      20
+
+RL 
+    10 30 20
+
+    10
+      \
+       30
+      /
+     20
